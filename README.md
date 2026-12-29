@@ -19,3 +19,4 @@ Computer Science diploma student at UiTM Jasin, seeking a cybersecurity or netwo
 ### Activities
 
 - Participant, Cybersecurity and Mobile App Sessions, ALUMNI.EXE 2026, UiTM Jasin
+- Participant, How Hackers Break Into WiFi webinar, 0day, January 2026
