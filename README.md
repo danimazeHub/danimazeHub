@@ -1,16 +1,21 @@
-## Hi there 👋
+## Dani Firdaus
 
-<!--
-**danimazeHub/danimazeHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science diploma student at UiTM Jasin, seeking a cybersecurity or networking internship from February to August 2027.
 
-Here are some ideas to get you started:
+### Skills (coursework level)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Networking:** Cisco Packet Tracer, Wireshark, routing, DHCP, DNS, IPv4 addressing, Windows Firewall
+- **Cybersecurity:** Nmap, Nessus, OpenVAS, Vega, Metasploit, Maltego, SQL injection basics
+- **Programming and web:** C++, Java, JavaScript, PHP, HTML, CSS, MySQL
+
+### Projects
+
+- **Two-LAN Network Design (group):** two LANs in Cisco Packet Tracer with routing, DHCP, DNS and a web server
+- **Peer-to-Peer Network Setup:** Cat5e cable, static IPv4 address, file and printer sharing, firewall rules
+- **Computer Security Labs:** class labs in scanning, reconnaissance and exploitation
+- **SoleHaus (group):** online shoe store built with PHP and MySQL
+- **Darah Melaka:** story-mode game, in development
+
+### Activities
+
+- Participant, Cybersecurity and Mobile App Sessions, ALUMNI.EXE 2026, UiTM Jasin
